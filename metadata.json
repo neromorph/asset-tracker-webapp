@@ -1,0 +1,6 @@
+{
+  "name": "Asset & Property Tracker",
+  "description": "Manajemen aset dan tagihan dengan reminder WhatsApp otomatis dan OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Firebase", "AI"]
+}
